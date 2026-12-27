@@ -1,6 +1,6 @@
 const SPREADSHEET_ID = "1GmxMQvb2STsKMnAILrX5ZVLXZKQ0TMjo5A0p5gOL7Z8";
 const SHEET_NAME = "Inquiries";
-const SHARED_TOKEN = "WPPOEizm5spHKQI4FY5Lddxl7Mc5LWrNIPylJvsldWA=";
+const SHARED_TOKEN = "MG0/7LwdfyaHvCGpoaoD4sktHvDRYA77ewkR8suT4EA=";
 
 const VALID_SERVICES = new Set([
   "Website or web app",
